@@ -7,8 +7,8 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+Below is my CV in PDF format. (Updated as of 08/01/2025)
 
-<embed src="/files/cv.pdf" type="application/pdf" width="100%" height="1000px" />
+{% include base_path %}
 
 <p><a href="/files/cv.pdf">Download CV</a></p>
