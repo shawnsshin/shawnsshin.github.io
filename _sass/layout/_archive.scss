@@ -43,6 +43,16 @@
   margin-bottom: 0.25em;
   font-family: $sans-serif-narrow;
 
+  a {
+    color: var(--global-text-color);
+    text-decoration: none;
+    
+    &:hover {
+      color: var(--global-link-color);
+      text-decoration: underline;
+    }
+  }
+
   a + a {
     opacity: 0.5;
   }
@@ -70,12 +80,14 @@
   border-radius: $border-radius;
   overflow: hidden;
   img {
-    width: 100%;
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
   }
 }
 
 .archive__item:hover {
-  .archive__item-teaser {
+  .archive__item-teaser img {
     box-shadow: 0 0 10px rgba(#000, 0.25);
   }
 
